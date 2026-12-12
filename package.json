@@ -58,7 +58,7 @@
 	},
 	"dependencies": {
 		"@noble/curves": "^2.2.0",
-		"@noble/hashes": "^1.8.0",
+		"@noble/hashes": "^2.5.0",
 		"bs58": "^6.0.0"
 	},
 	"publishConfig": {
